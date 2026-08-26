@@ -1,0 +1,22 @@
+
+# Process of LLMs workflow
+1. Tokenization - break down into words
+2. Embedding - convert words into numbers
+3. Transformer mechanism
+4. Prediction - predict the next word
+5. Response generation
+
+How to generate audio or song using suno
+How to prepare for interview using chatbots
+
+# OpenRoutes
+We can check all LLM model available
+
+# We use multi to compare LLM models. Which model perfect for which task.
+
+# Multiple Prompting techniques
+
+
+
+
+
