@@ -49,7 +49,7 @@ It helps in creating reusable components, handling events, and managing componen
 2. We can write JavaScript expression inside jsx using `curly braces` {}
 3. JSX tags can be self-closed in some cases.
 4. In html we use class and for attributes. In JSX we use className and htmlFor
-5. Write all HTML Attributes in camelCase in JSX. Ex : onMouseOVer, onChange, onInput
+5. Write all HTML Attributes in camelCase in JSX. Ex : onMouseOVer, onChange, onInput, onClick, onSubmit etc
 6. To define inline styles for JSX, you write it as an object, with the properties in camelCase, 
    the values in quotes, and then you pass it inline to the JSX.
 

@@ -31,6 +31,17 @@
         MaxKey
 3. MongoDB's data types (String, Int32, Int64, Double, Decimal128, ObjectId, Date, Array, Embedded Document)
 
+----------------------------------------------------------------------------------------------
+# Mongoose gives you:
+Schema
+Models
+Validation
+Type casting
+Middleware/hooks
+Query helpers
+Relationships/population
+Easier CRUD operations
+
 -----------------------------------------------------------------------------------------------
 # intall mongodb in ubuntu
     1. Import the GPG Key
@@ -77,6 +88,7 @@
 
 # Connect to a Cloud Database (MongoDB Atlas)
     mongodb+srv://<username>:<password>@cluster0.abcde.mongodb.net/
+    mongosh "mongodb+srv://clustersep2026.hvnx3oh.mongodb.net/" --apiVersion 1 --username nagamaiah63_db_user
 
 -----------------------------------------------------------------------------------------------
 # MongoDB Shell commands
@@ -130,10 +142,67 @@
                                                          https://www.mongodb.com/docs/manual/reference/method/db.collection.distinct
 
 
+-----------------------------------------------------------------------------------------------
+# MongoDB Nodejs connect using Mongodb driver(MongoClient)
+
+Install MongoDB's Node.js driver:
+npm install mongodb
+
+import { MongoClient } from "mongodb";
+
+const uri = "mongodb://localhost:27017";
+
+const client = new MongoClient(uri);
+
+async function main() {
+    await client.connect();
+
+    console.log("MongoDB connected!");
+
+    const db = client.db("myapp");
+
+    const users = db.collection("users");
+
+    await users.insertOne({
+        name: "Nagamaiah",
+        age: 30
+    });
+
+    const data = await users.find().toArray();
+
+    console.log(data);
+
+    await client.close();
+}
+
+main();
 
 
 
 
 
 -----------------------------------------------------------------------------------------------
-# MongoDB Nodejs connect using Mongodb driver(MongoClient)
+# MongoDB Nodejs connect using mongoose driver(mongoose.connect())
+
+Install mongoose module
+npm install mongoose
+
+Connect db
+import mongoose from "mongoose";
+await mongoose.connect("mongodb://localhost:27017/myapp");
+console.log("MongoDB connected!");
+
+
+
+
+
+
+
+
+
+
+------------------------------------------------------------------------------------------------
+# Nodejs Mongoose Schema
+
+A Schema defines the structure of your MongoDB documents from your application's point of view.
+
